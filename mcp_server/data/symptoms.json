@@ -1,0 +1,42 @@
+{
+  "respiratory": {
+    "symptom": "respiratory_syndrome",
+    "name": "Syndrome respiratoire simple",
+    "description": "Affection des voies respiratoires supérieures se manifestant par une toux légère, un écoulement nasal et une congestion sans signe de détresse respiratoire.",
+    "red_flags": [
+      "Difficulté à respirer ou essoufflement au repos",
+      "Douleur ou oppression thoracique persistante",
+      "Lèvres ou visage bleuis (cyanose)",
+      "Confusion ou somnolence inhabituelle",
+      "Fièvre élevée persistante (> 39°C) ne répondant pas aux antipyrétiques"
+    ],
+    "interim_care": "Repos strict au lit, hydratation abondante (eau, tisanes chaudes), lavage nasal régulier au sérum physiologique, surveillance régulière de la température et de la fréquence respiratoire. Consulter en urgence si un drapeau rouge apparaît.",
+    "clinical_synthesis": "Le patient présente des symptômes typiques d'une infection bénigne des voies respiratoires supérieures. Pas de signe immédiat de gravité clinique. Une prise en charge symptomatique à domicile est recommandée à ce stade."
+  },
+  "red_flags": {
+    "symptom": "red_flags",
+    "name": "Symptômes d'alerte (Red Flags)",
+    "description": "Présence de signes cliniques de gravité nécessitant une évaluation médicale urgente ou immédiate.",
+    "red_flags": [
+      "Dyspnée sévère (difficulté respiratoire majeure)",
+      "Douleur thoracique constrictive irradiant vers le bras ou la mâchoire",
+      "Perte de connaissance ou confusion aiguë",
+      "Hémorragie active ou non contrôlée",
+      "Fièvre chez le nourrisson de moins de 3 mois"
+    ],
+    "interim_care": "Repos immédiat en position assise ou demi-assise. Arrêt de toute activité physique. Appeler immédiatement les secours médicaux d'urgence (SAMU / 15 ou 112). Ne pas prendre de médicaments sans avis médical urgent.",
+    "clinical_synthesis": "Le patient présente des critères de gravité clinique immédiate ('Red Flags'). Une évaluation médicale d'urgence est nécessaire. Orientation immédiate vers un service d'urgence ou régulation médicale recommandée."
+  },
+  "benign": {
+    "symptom": "benign_case",
+    "name": "Cas bénin",
+    "description": "Symptômes légers et localisés sans altération de l'état général ni signe de gravité.",
+    "red_flags": [
+      "Apparition d'une fièvre",
+      "Aggravation ou persistance des symptômes au-delà de 7 jours",
+      "Apparition d'une douleur localisée intense"
+    ],
+    "interim_care": "Repos à la demande, bonne hydratation, alimentation équilibrée, surveillance simple de l'évolution des symptômes sur quelques jours.",
+    "clinical_synthesis": "Tableau clinique bénin et auto-limitant à ce stade. Ne présente aucun signe de gravité ni critère d'orientation urgente. Autosurveillance recommandée."
+  }
+}

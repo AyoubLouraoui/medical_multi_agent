@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+pydantic
+mcp
+python-dotenv
+pytest
+httpx
+nest_asyncio
