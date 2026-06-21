@@ -1,6 +1,6 @@
 # Rapport Technique : Système Multi-Agents Médical avec LangGraph
 
-**Auteur :** Groupe Étudiant / Concepteur
+**Auteur :** Ayoub Louraoui
 **Destinataire :** Pr. Mohamed YOUSSFI
 **Date :** 21 Juin 2026
 
